@@ -1,0 +1,7 @@
+<h1>Platos de más de S/ 20</h1>
+{% for p in platos %}
+    <p>{{ p.nombre }} - S/ {{ p.precio }}</p>
+{% empty %}
+    <p>No hay platos.</p>
+{% endfor %}
+

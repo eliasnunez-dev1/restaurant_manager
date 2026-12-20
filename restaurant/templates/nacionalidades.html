@@ -1,0 +1,6 @@
+{% for m in meseros %}
+    <p>{{ m.nombre }} - {{ m.nacionalidad }} - {{ m.edad }} años</p>
+{% empty %}
+    <p>No hay meseros.</p>
+{% endfor %}
+
